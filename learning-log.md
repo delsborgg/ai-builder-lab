@@ -42,3 +42,5 @@ My reflection
 ## 2026-12-04 – Missing Semester
 - Clicked: I think what clicked was that we can do this is interface or frontend, but this was is way faster
 - Still fuzzy: I think it's still fuzzy of like why I exactly need to locate each file, being able to rename them and stuff here in terminal. I could just do it on the frontend, like locate it and rename it, not sure of the advantages and why the commands help me so far. But maybe I will learn more about the benefits and the need to learn 
+
+I made the Roadmap better at explaining the steps today by telling claude to be more precise and specific.
