@@ -44,3 +44,23 @@ My reflection
 - Still fuzzy: I think it's still fuzzy of like why I exactly need to locate each file, being able to rename them and stuff here in terminal. I could just do it on the frontend, like locate it and rename it, not sure of the advantages and why the commands help me so far. But maybe I will learn more about the benefits and the need to learn 
 
 I made the Roadmap better at explaining the steps today by telling claude to be more precise and specific.
+
+
+Prediction Part B The HubSpot export script
+
+
+I think 6 companies will come back, since I created 5 companies and the HubSpot company was there as a default... But maybe only 5, since Opally only has 1-5 employees and last time we asked for plus 50 and in the Nordics, so perhaps only 5. But this script doesn't say anything about +50, so I think 6 companies will come out. I am not sure what HubSpots answer will look like, it will probably approve and come back with quite a few blanks...
+
+What came out:
+
+The amount of companies employee count and country matched, it's what I predicted although I dind not write everything. It basically came abck with all the data that was filled in, which makes sense.
+
+Step 9: Things I did not expect
+
+I did not expect it to return with when the company was created, that was a surprise. Also when it was updated at last. And that each company has a unique company ID, I figure youcan do some cool things with that.
+
+ID: Useful to spot duplicates, companies might have similar names but each has a unique ID.
+Create Date: Useful for asking: How many companies did we create this month?", or how long it has sat without becoming a deal.
+
+Last updated: Efficiency: instead of fetching everything every time, a script can ask for "only what changed since yesterday". That matters when you have 10,000 records instead of five.
+Stale records: "not touched in 90 days" is a classic follow-up trigger.
