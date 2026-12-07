@@ -64,3 +64,13 @@ Create Date: Useful for asking: How many companies did we create this month?", o
 
 Last updated: Efficiency: instead of fetching everything every time, a script can ask for "only what changed since yesterday". That matters when you have 10,000 records instead of five.
 Stale records: "not touched in 90 days" is a classic follow-up trigger.
+
+Part C, Sunday Week 1:
+• Could you explain this week's build without notes? (yes / partly / no)
+	Somewhat I think I could, so I would say partly.
+• How many errors did you fix on your own?
+	I think I got help with all of the errors to be honest. And I had to tell Claude to make the guide more readable to someone who isn't a software developer, make it more understandable. So I think that also triggered my need to ask for more help along the way.
+• How often were your predictions right?
+	I would say surprisingly oftena actually! 
+• Did Claude Code get it right on the first plan, or did you have to correct it?
+	I had to correct the plan a lot a long the way honestly. So maybe that could be on my part, not stressing the fact that I'm basically like an idiot with this stuff, but with an eager to learn. But along the way it's I changed a lot.
